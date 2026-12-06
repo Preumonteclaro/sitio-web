@@ -1,0 +1,56 @@
+/* =====================================================================
+   MARCA PREUNIVERSITARIO MONTE CLARO
+   Hoja de estilos compartida por:
+     - la página de ventas (www.preumonteclaro.cl)
+     - el aula virtual en Moodle (pantalla de inicio de sesión y botones)
+   Para cambiar un color o la tipografía en ambos sitios, edita SOLO
+   las variables de la sección 1.
+   ===================================================================== */
+
+/* 1. Variables de marca ------------------------------------------------ */
+:root{
+  --pmc-navy:#293d85;      /* azul principal */
+  --pmc-navy-d:#1d2c63;    /* azul oscuro (hover, pie de página) */
+  --pmc-green:#9bc354;     /* verde de llamados a la acción */
+  --pmc-green-d:#7fa63d;   /* verde oscuro (hover, subtítulos) */
+  --pmc-ink:#1f2937;       /* texto principal */
+  --pmc-mute:#4c5a73;      /* texto secundario */
+  --pmc-line:#e3e7ef;      /* bordes */
+  --pmc-soft:#f4f6fb;      /* fondos suaves */
+  --pmc-field:#eef4e4;     /* fondo de campos de formulario */
+  --pmc-radius:16px;       /* esquinas de tarjetas */
+  --pmc-font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+
+/* 2. Aula virtual (Moodle): pantalla de inicio de sesión ----------------- */
+body.pagelayout-login{font-family:var(--pmc-font)}
+body.pagelayout-login .login-wrapper h1,
+body.pagelayout-login .login-wrapper h2,
+body.pagelayout-login .login-wrapper h3,
+body.pagelayout-login .login-wrapper h4{color:var(--pmc-navy)!important;font-weight:700}
+body.pagelayout-login .login-wrapper label{color:var(--pmc-ink);font-weight:600}
+body.pagelayout-login .login-wrapper .form-control{min-height:48px;border-radius:10px;border:2px solid var(--pmc-line);background:#fff;font-size:16px}
+body.pagelayout-login .login-wrapper .form-control:focus{border-color:var(--pmc-green);box-shadow:0 0 0 3px rgba(155,195,84,.25)}
+body.pagelayout-login #loginbtn{background:var(--pmc-green)!important;border-color:var(--pmc-green)!important;color:#fff!important;border-radius:999px!important;min-height:50px;font-weight:700;font-size:16px}
+body.pagelayout-login #loginbtn:hover,body.pagelayout-login #loginbtn:focus{background:var(--pmc-green-d)!important;border-color:var(--pmc-green-d)!important}
+body.pagelayout-login #loginguestbtn{background:#fff!important;border:2px solid var(--pmc-navy)!important;color:var(--pmc-navy)!important;border-radius:999px!important;min-height:46px;font-weight:700}
+body.pagelayout-login #loginguestbtn:hover{background:var(--pmc-navy)!important;color:#fff!important}
+body.pagelayout-login .login-wrapper a{color:var(--pmc-navy)!important;font-weight:600}
+body.pagelayout-login .login-wrapper a:hover{color:var(--pmc-green-d)!important}
+body.pagelayout-login .pmc-volver{display:block;text-align:center;margin-top:18px;font-size:14px}
+
+/* 3. Aula virtual (Moodle): botones principales en todo el sitio --------- */
+.btn-primary{background-color:var(--pmc-navy);border-color:var(--pmc-navy)}
+.btn-primary:hover,.btn-primary:focus{background-color:var(--pmc-navy-d);border-color:var(--pmc-navy-d)}
+
+/* 4. Aula virtual (Moodle): portada con logo grande (computador) --------- */
+@media (min-width:768px){
+  body.pagelayout-frontpage .navbar.fixed-top{height:112px;background:var(--pmc-navy)!important}
+  body.pagelayout-frontpage .navbar.fixed-top .navbar-brand{height:112px!important;background:transparent!important}
+  body.pagelayout-frontpage .navbar.fixed-top .navbar-brand-logo{height:72px!important;max-height:none!important;width:auto}
+  body.pagelayout-frontpage #page{margin-top:112px!important}
+  body.pagelayout-frontpage .drawer{top:112px!important;height:calc(100% - 112px)!important}
+}
+@media (min-width:1400px){
+  body.pagelayout-frontpage .navbar.fixed-top .navbar-brand-logo{height:96px!important}
+}

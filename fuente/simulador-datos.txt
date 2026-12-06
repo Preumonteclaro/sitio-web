@@ -1,0 +1,389 @@
+0|Actuación|795.2|12|12|16|10|0|0|10|
+0|Administración Pública|785.8|20|20|20|30|0|||10
+0|Agronomía e Ingeniería Forestal|745.6|20|30|10|30|0|10|0|
+0|Antropología- Arqueología|760|20|25|20|20|0|0|15|
+0|Arquitectura|855.2|20|20|15|35|0|||10
+0|Arte|688.55|20|30|20|15|0|0|15|
+0|Astronomía|897.65|20|20|10|35|0|15|0|
+0|Biología|802.6|20|20|10|25|0|25|0|
+0|Biología Marina|791.95|20|20|10|25|0|25|0|
+0|Bioquímica|893.6|20|20|10|30|0|20|0|
+0|Ciencia Política|848.3|20|25|20|20|0|0|15|
+0|College Artes y Humanidades|716.6|20|20|25|25|0|0|10|
+0|College Ciencias Naturales y Matemáticas|862.65|20|20|10|35|0|15|0|
+0|College Ciencias Sociales|769.45|20|20|25|25|0|0|10|
+0|Construcción Civil|750.6|20|20|10|40|0|10|0|
+0|Derecho|872.35|20|25|25|10|0|0|25|
+0|Diseño|776.55|25|25|20|20|0|0|10|
+0|Enfermería|831.25|20|25|10|20|0|25|0|
+0|Estadística|809.25|20|10|10|45|5|10|0|
+0|Filosofía|615.6|25|25|25|15|0|0|10|
+0|Física|887.65|20|10|10|45|0|15|0|
+0|Fonoaudiología|699.25|20|25|10|20|0|25|0|
+0|Geografía|674.15|20|20|20|25|0|0|15|
+0|Historia|740.55|20|20|15|10|0|0|35|
+0|Ingeniería|898.65|20|20|10|25|10|15|0|
+0|Ingeniería Comercial|870.1|20|20|10|30|10|||10
+0|Ingeniería en Recursos Naturales|679.4|15|25|10|25|10|15|0|
+0|Kinesiología|806.5|20|25|10|20|0|25|0|
+0|Letras Hispánicas|709.3|25|25|25|15|0|0|10|
+0|Letras Inglesas|709.5|25|25|25|15|0|0|10|
+0|Licenciatura en Ingeniería en Ciencia de Datos|791|20|20|10|30|10|10|0|
+0|Licenciatura en Ingeniería en Ciencia de la Computación|809.3|20|20|10|25|10|15|0|
+0|Licenciatura en Interpretación Musical|720.96|12|12|12|14|0|||10
+0|Licenciatura en Música|664.08|12|12|12|14|0|||10
+0|Matemática|783.65|20|10|10|45|0|15|0|
+0|Medicina|958.4|20|20|15|20|0|25|0|
+0|Medicina Veterinaria|829.35|20|20|20|25|0|15|0|
+0|Nutrición y Dietética|744.9|20|25|10|20|0|25|0|
+0|Odontología|866.9|20|25|10|20|0|25|0|
+0|Pedagogía en Educación Especial|666|20|20|20|20|0|20|0|
+0|Pedagogía en Educación Física y Salud para Educación Básica y Media|757.3|20|30|10|30|0|10|0|
+0|Pedagogía en Educación General Básica|702.75|25|25|20|20|0|||10
+0|Pedagogía en Educación General Básica Villarrica|487|10|40|20|20|0|||10
+0|Pedagogía en Educación Media en Ciencias Naturales y Biología|772.7|20|20|10|40|0|10|0|
+0|Pedagogía en Educación Media en Física|782.7|20|20|10|40|0|10|0|
+0|Pedagogía en Educación Media en Matemática|808.55|20|20|10|35|5|10|0|
+0|Pedagogía en Educación Media en Química|624|20|20|10|40|0|10|0|
+0|Pedagogía en Educación Parvularia|725.45|25|25|20|20|0|||10
+0|Pedagogía en Educación Parvularia Villarrica|534.5|10|40|20|20|0|||10
+0|Pedagogía en Ingles para Educación Básica y Media|772.2|20|20|30|20|0|0|10|
+0|Periodismo - Dirección Audiovisual - Publicidad|816.3|15|25|25|20|0|0|15|
+0|Psicología|874.3|25|25|10|20|0|||20
+0|Química|833.5|20|20|10|35|0|15|0|
+0|Química y Farmacia|906.25|20|20|10|35|0|15|0|
+0|Sociología|724.95|20|25|20|20|0|0|15|
+0|Teología|512.05|25|25|25|10|0|0|15|
+0|Terapia Ocupacional|736.8|20|20|20|20|0|20|0|
+0|Trabajo Social|710.1|25|25|15|15|0|0|20|
+1|Arquitectura (Santiago)|527.85|10|25|25|30|0|||10
+1|Arquitectura (Concepción)|503.05|10|40|15|25|0|||10
+1|Bachillerato en Derecho, Ciencias Sociales y Humanidades|552.8|10|30|40|10|0|||10
+1|Bachillerato en Diseño|508.55|10|10|35|35|0|||10
+1|Bachillerato en Enfermería|512.2|25|25|20|20|0|||10
+1|Bachillerato en Ingeniería Comercial|664.9|10|30|10|40|0|||10
+1|Bachillerato en Psicología|509.9|10|25|35|20|0|||10
+1|Ciencia Política y Políticas Públicas|610.1|10|30|25|20|0|||15
+1|Cine y Comunicación Audiovisual|512.2|25|25|30|10|0|||10
+1|Derecho (Santiago)|749|10|30|40|10|0|||10
+1|Derecho (Concepción)|502|20|25|35|10|0|||10
+1|Diseño (Santiago)|551.7|25|25|20|20|0|||10
+1|Diseño (Concepción)|509.3|10|10|35|35|0|||10
+1|Enfermería (Santiago)|691.45|25|25|20|20|0|||10
+1|Enfermería (Concepción)|504.5|25|25|20|20|0|||10
+1|Geología|508.25|10|25|10|45|0|||10
+1|Global Business Administration|807.6|10|30|10|40|0|||10
+1|Ingeniería Civil en Biomedicina|881.35|10|25|10|40|5|||10
+1|Ingeniería Civil en Informática e Innovación Tecnológica (Santiago)|763.45|10|25|10|40|5|||10
+1|Ingeniería Civil en Informática e Innovación Tecnológica (Concepción)|502.5|10|25|10|40|5|||10
+1|Ingeniería Civil en Informática e Inteligencia Artificial|782.1|10|25|10|40|5|||10
+1|Ingeniería Civil en Minería|616.15|10|25|10|40|5|||10
+1|Ingeniería Civil en Obras Civiles|512.95|10|25|10|40|5|||10
+1|Ingeniería Civil Industrial (Santiago)|767.25|10|25|10|40|5|||10
+1|Ingeniería Civil Industrial (Concepción)|502.05|10|25|10|40|5|||10
+1|Ingeniería Civil Plan Común|680.65|10|25|10|40|5|||10
+1|Ingeniería Comercial (Santiago)|772.3|10|30|10|40|0|||10
+1|Ingeniería Comercial (Concepción)|604.5|20|20|10|40|0|||10
+1|Kinesiología (Santiago)|591.9|20|30|20|20|0|||10
+1|Kinesiología (Concepción)|513.8|10|35|15|30|0|||10
+1|Medicina|956.4|20|20|10|40|0|10|0|
+1|Negocios y Ciencia de Datos|742|10|30|10|40|0|||10
+1|Nutrición y Dietética|508.4|25|10|30|25|0|||10
+1|Obstetricia|644.3|20|30|20|20|0|||10
+1|Odontología (Santiago)|734|20|20|20|25|0|||15
+1|Odontología (Concepción)|542.65|10|40|15|25|0|||10
+1|Pedagogía en Educación Básica con Menciones|544.9|25|25|20|20|0|||10
+1|Pedagogía en Educación de Párvulos|562.3|25|25|25|15|0|||10
+1|Periodismo y Comunicación (Santiago)|595.5|25|25|30|10|0|||10
+1|Periodismo y Comunicación (Concepción)|518.1|25|25|30|10|0|||10
+1|Psicología (Santiago)|752.95|25|25|20|20|0|||10
+1|Psicología (Concepción)|502.9|25|25|20|20|0|||10
+1|Publicidad y Marketing|650.8|25|25|30|10|0|||10
+1|Química y Farmacia|822.8|20|30|10|30|0|||10
+1|Tecnología Médica|531.2|20|20|20|30|0|||10
+1|Terapia Ocupacional|509.2|10|20|35|25|0|||10
+2|Actuación Teatral|556.3|10|10|10|10|0|0|10|
+2|Administración Pública|774.2|10|30|20|20|0|0|20|
+2|Arqueología|764.8|20|20|20|15|0|||25
+2|Arquitectura|741|10|20|20|30|10|||10
+2|Artes Visuales, Lic. en Artes con Mención en|653.55|10|20|35|10|0|0|25|
+2|Bachillerato, Programa Académico de|836.1|20|20|25|25|0|||10
+2|Biología con Mención en Medio Ambiente|680.85|10|20|20|10|15|25|0|
+2|Bioquímica|800.2|10|20|10|20|10|30|0|
+2|Ciencia Política|816.4|10|30|20|20|0|0|20|
+2|Cine y Televisión|760.65|15|25|25|20|0|||15
+2|Contador Auditor|775.55|10|20|10|35|15|||10
+2|Danza|751.4|10|10|10|10|0|0|10|
+2|Derecho|851.2|20|20|25|10|0|0|25|
+2|Diseño|714.8|10|30|25|25|0|||10
+2|Diseño Teatral|644.1|10|20|25|20|0|0|25|
+2|Enfermería|781.4|10|20|15|20|0|35|0|
+2|Estudios Internacionales|869.15|15|20|25|20|0|0|20|
+2|Filosofía, Licenciatura en|491.25|10|20|35|15|0|0|20|
+2|Fonoaudiología|639.3|10|20|15|20|0|35|0|
+2|Geografía|647.25|10|25|20|25|0|||20
+2|Historia, Licenciatura en|701.7|10|20|20|15|0|0|35|
+2|Ingeniería Agronómica|687|20|40|10|20|0|||10
+2|Ingeniería Comercial|829.6|10|20|10|35|15|||10
+2|Ingeniería en Alimentos|650.9|10|20|10|20|10|30|0|
+2|Ingeniería en Biotecnología Molecular|805.55|10|20|20|10|15|25|0|
+2|Ingeniería en Información y Control de Gestión|786.35|10|20|10|35|15|||10
+2|Ingeniería en Recursos Hídricos|509|10|30|10|25|5|||20
+2|Ingeniería en Recursos Naturales Renovables|608.4|20|40|10|15|5|||10
+2|Ingeniería en Sonido|799.4|10|20|20|30|10|10|0|
+2|Ingeniería Forestal|484.45|10|35|10|25|0|||20
+2|Ingeniería y Ciencias - Plan Común|833.85|10|25|10|20|20|15|0|
+2|Kinesiología|766|10|20|15|20|0|35|0|
+2|Lic. en Ciencias con Mención en Biología|672.35|10|20|20|15|15|20|0|
+2|Lic. en Ciencias con Mención en Física|717.4|10|20|20|20|20|10|0|
+2|Lic. en Ciencias con Mención en Matemáticas|612.5|10|20|20|20|20|10|0|
+2|Lic. en Ciencias con Mención en Química|575.15|10|20|20|10|15|25|0|
+2|Licenciado/a en Artes con Mención en Composición|679.1|10|10|10|10|0|0|10|
+2|Lingüística y Literatura con Mención, Licenciatura en|625.2|10|20|30|15|0|0|25|
+2|Lingüística y Literatura Inglesas, Licenciatura en|564.9|10|20|35|15|0|0|20|
+2|Medicina|931.15|10|20|15|20|0|35|0|
+2|Medicina Veterinaria|775.3|10|20|20|35|0|15|0|
+2|Nutrición y Dietética|700.3|10|20|15|20|0|35|0|
+2|Obstetricia y Puericultura|758.35|10|20|15|20|0|35|0|
+2|Odontología|810.7|10|20|15|20|0|35|0|
+2|Pedagogía en Educación Básica|709.45|10|20|25|25|0|||20
+2|Pedagogía en Educación Especial|633.8|20|20|20|20|0|||20
+2|Pedagogía en Educación Física|685.15|20|20|20|15|0|||25
+2|Pedagogía en Educación Media en Biología y Química|503.55|10|20|20|15|10|25|0|
+2|Pedagogía en Educación Media en Matemática y Física|660.85|10|20|20|20|15|15|0|
+2|Pedagogía en Educación Parvularia|681.5|30|20|20|15|0|||15
+2|Periodismo|762.75|15|25|25|20|0|0|15|
+2|Psicología|866.55|10|30|25|20|0|||15
+2|Química|717.4|10|20|10|20|10|30|0|
+2|Química Ambiental|588.6|10|20|20|10|15|25|0|
+2|Química y Farmacia|809.1|10|20|10|20|10|30|0|
+2|Sociología|725.65|20|20|25|20|0|0|15|
+2|Tecnología Médica|794.35|10|20|15|20|0|35|0|
+2|Teoría de la Música|696.95|10|20|30|15|0|0|25|
+2|Teoría e Historia del Arte, Lic. en Artes con Mención en|582.25|10|20|35|10|0|0|25|
+2|Terapia Ocupacional|693.8|10|20|20|20|0|30|0|
+2|Trabajo Social|690.25|20|20|25|20|0|||15
+3|Bachillerato de Ingeniería Civil|792.1|10|30|10|40|0|||10
+3|Bachillerato de Ingeniería Comercial|768|10|30|10|40|0|||10
+3|Comunicación Estratégica - Periodismo, Doble Título (Peñalolén)|697.9|10|30|40|10|0|||10
+3|Comunicación Estratégica - Periodismo, Doble Título (Viña del Mar)|660.9|10|30|40|10|0|||10
+3|Derecho (Peñalolén)|768.7|10|30|40|10|0|||10
+3|Derecho (Viña del Mar)|729.8|10|30|40|10|0|||10
+3|Doble Grado Derecho + Ingeniería Comercial (Peñalolén)|842.55|10|30|25|25|0|||10
+3|Doble Grado Derecho + Ingeniería Comercial (Viña del Mar)|812.45|10|30|25|25|0|||10
+3|Doble Título Arquitectura + Ingeniería Civil Industrial|800.65|10|30|10|35|0|||10
+3|Doble Título Ingeniería Comercial + Sociología|778.4|10|30|20|30|0|||10
+3|Ingeniería Civil (Plan Común) - 4 Carreras o Especialidades (Viña del Mar)|712.35|10|30|10|35|5|||10
+3|Ingeniería Civil (Plan Común) - 7 Carreras o Especialidades (Peñalolén)|814.95|10|30|10|35|5|||10
+3|Ingeniería Aeroespacial||10|30|10|35|5|||10
+3|Ingeniería Comercial (Peñalolén)|811.4|10|30|10|35|5|||10
+3|Ingeniería Comercial (Viña del Mar)|741|10|30|10|35|5|||10
+3|Ingeniería en Computer Science|756.75|10|30|10|35|5|||10
+3|Ingeniería en Negocios y Tecnología (Peñalolén)|794.9|10|30|15|15|0|||10
+3|Ingeniería en Negocios y Tecnología (Viña del Mar)|722.85|10|30|15|35|0|||10
+3|International Management (Peñalolén)|892.5|10|30|10|40|0|||10
+3|International Management (Viña del Mar)|801.4|10|30|10|40|0|||10
+3|Psicología (Peñalolén)|746|10|30|35|15|0|||10
+3|Psicología (Viña del Mar)|699.3|10|30|35|15|0|||10
+4|Administración de Servicios|670.7|10|15|25|40|0|||10
+4|Bachillerato de Derecho|723.3|10|15|30|20|0|0|25|
+4|Bachillerato de Enfermería|588.9|20|20|20|30|0|10|0|
+4|Bachillerato de Ingeniería|748|10|25|10|40|5|10|0|
+4|Bachillerato de Ingeniería Comercial|770.2|10|10|10|60|0|||10
+4|Bachillerato de Medicina|905.55|10|15|20|35|0|20|0|
+4|Bachillerato de Obstetricia y Puericultura|621.2|20|20|20|30|0|10|0|
+4|Bachillerato de Odontología|692.95|20|20|15|30|0|15|0|
+4|Bachillerato de Psicología|736|20|25|20|20|0|||15
+4|Derecho|790.4|10|15|30|20|0|0|25|
+4|Derecho e Historia|799.3|10|15|30|20|0|0|25|
+4|Derecho y Filosofía|807.85|10|15|30|20|0|0|25|
+4|Educación de Párvulos con Menciones|628.15|20|25|25|20|0|||10
+4|Enfermería|750.5|20|20|20|30|0|0|10|
+4|Filosofía|696.7|10|20|30|20|0|||20
+4|Historia|615.95|10|15|30|10|0|0|35|
+4|Ingeniería Civil (Plan Común)|812.4|10|25|10|40|5|10|0|
+4|Ingeniería Comercial|797.4|10|25|10|40|5|||10
+4|International Business|798|10|25|10|40|5|||10
+4|Kinesiología|690.25|15|20|20|35|0|10|0|
+4|Literatura|660.65|25|25|25|15|0|||10
+4|Marketing y Publicidad|690.15|10|25|40|15|0|||10
+4|Medicina|944|10|15|20|35|0|20|0|
+4|Nutrición y Dietética|561|15|25|20|30|0|10|0|
+4|Obstetricia y Puericultura|689.7|20|20|20|30|0|10|0|
+4|Odontología|824.85|20|20|15|30|0|15|0|
+4|Pedagogía Básica Bilingue Inglés/Español|575.75|10|15|30|35|0|||10
+4|Pedagogía Básica con Menciones|577.9|20|25|25|20|0|||10
+4|Periodismo y Comunicación Estratégica|603.2|10|20|40|20|0|||10
+4|Psicología|793.15|20|25|20|20|0|||15
+4|Terapia Ocupacional|709.2|15|20|25|30|0|10|0|
+5|Administración en Ecoturismo (Santiago)|453.3|20|30|10|30|0|||10
+5|Administración en Ecoturismo (Viña del Mar)|547.7|20|30|10|30|0|||10
+5|Administración en Ecoturismo (Concepción)|494.6|20|30|10|30|0|||10
+5|Arquitectura (Santiago)|439.8|20|30|10|30|0|||10
+5|Arquitectura (Viña del Mar)|475.3|20|30|10|30|0|||10
+5|Arquitectura (Concepción)|476.7|20|30|10|30|0|||10
+5|Artes Visuales|465.7|20|10|30|20|0|||20
+5|Bachillerato en Ciencias de la Salud (Viña del Mar)|653|20|30|10|30|0|10|0|
+5|Bachillerato en Ciencias de la Salud (Concepción)|463.3|20|30|10|30|0|10|0|
+5|Bachillerato en Ciencias de la Salud (Las Condes)|402.8|20|30|10|30|0|10|0|
+5|Bachillerato en Ciencias de la Salud (República)|466.7|20|30|10|30|0|10|0|
+5|Biología|433.9|20|30|10|20|0|20|0|
+5|Biología Marina|424.9|20|30|10|30|0|||10
+5|Bioquímica|568.6|20|30|10|20|0|20|0|
+5|Computer Science Engineering|457.95|30|10|10|35|5|10|0|
+5|Contador Auditor (Santiago)|401.2|10|40|10|30|0|||10
+5|Contador Auditor (Viña del Mar)|464.5|10|40|10|30|0|||10
+5|Derecho (Viña del Mar)|405.6|20|30|30|10|0|0|10|
+5|Derecho (Concepción)|471.2|20|30|30|10|0|0|10|
+5|Derecho (Bellavista)|428|20|30|30|10|0|0|10|
+5|Derecho (Las Condes)|575.1|20|30|30|10|0|0|10|
+5|Diseño de Juegos Digitales (Santiago)|462.4|20|10|30|20|0|||20
+5|Diseño de Juegos Digitales (Concepción)|444.6|20|10|30|20|0|||20
+5|Diseño de Vestuario y Textil|413.5|20|10|30|20|0|||20
+5|Diseño Gráfico|455.2|20|10|30|20|0|||20
+5|Educación Parvularia (Santiago)|464.5|20|30|10|30|0|||10
+5|Educación Parvularia (Viña del Mar)|485.2|20|30|10|30|0|||10
+5|Enfermería (Viña del Mar)|514.67|10|30|20|20|0|20|0|
+5|Enfermería (Concepción)|419.6|10|30|20|20|0|20|0|
+5|Enfermería (Las Condes)|553.9|10|30|20|20|0|20|0|
+5|Enfermería (República)|480.67|10|30|20|20|0|20|0|
+5|Entrenador Deportivo (Santiago)|426.6|30|40|10|10|0|||10
+5|Entrenador Deportivo (Viña del Mar)|413|30|40|10|10|0|||10
+5|Entrenador Deportivo (Concepción)|438.8|30|40|10|10|0|||10
+5|Fonoaudiología (Santiago)|448.2|20|30|10|30|0|||10
+5|Fonoaudiología (Concepción)|473.8|20|30|10|30|0|||10
+5|Fonoaudiología (Viña del Mar)|457.4|20|30|10|30|0|||10
+5|Geología (Santiago)|412|20|30|10|30|0|10|0|
+5|Geología (Viña del Mar)|446.8|20|30|10|30|0|10|0|
+5|Geología (Concepción)|510.8|20|30|10|30|0|10|0|
+5|Ingeniería Ambiental|453.9|20|25|10|30|5|||10
+5|Ingeniería Civil|449.5|30|15|10|30|5|10|0|
+5|Ingeniería Civil Eléctrica|593.5|20|25|10|30|5|10|0|
+5|Ingeniería Civil en Minas (Santiago)|567.45|10|35|10|30|5|10|0|
+5|Ingeniería Civil en Minas (Viña del Mar)|421.6|10|35|10|30|5|10|0|
+5|Ingeniería Civil en Minas (Concepción)|429.4|10|35|10|30|5|10|0|
+5|Ingeniería Civil Industrial (Viña del Mar)|479.4|20|25|10|30|5|10|0|
+5|Ingeniería Civil Industrial (Concepción)|474.5|20|25|10|30|5|10|0|
+5|Ingeniería Civil Industrial (Antonio Varas)|432.95|20|25|10|30|5|10|0|
+5|Ingeniería Civil Industrial (Las Condes)|641.25|20|25|10|30|5|10|0|
+5|Ingeniería Civil Informática (Viña del Mar)|446.45|30|10|10|35|5|10|0|
+5|Ingeniería Civil Informática (Concepción)|509.5|30|10|10|35|5|10|0|
+5|Ingeniería Civil Informática (Antonio Varas)|447.6|30|10|10|35|5|10|0|
+5|Ingeniería Civil Informática (Las Condes)|551.55|30|10|10|35|5|10|0|
+5|Ingeniería Comercial (Viña del Mar)|428.9|10|40|10|30|0|||10
+5|Ingeniería Comercial (Concepción)|450.6|10|40|10|30|0|||10
+5|Ingeniería Comercial (Bellavista)|393.6|10|40|10|30|0|||10
+5|Ingeniería Comercial (Las Condes)|434.6|10|40|10|30|0|||10
+5|Ingeniería en Administración de Empresas (Santiago)|430.8|10|40|10|30|0|||10
+5|Ingeniería en Administración de Empresas (Viña del Mar)|423.6|10|40|10|30|0|||10
+5|Ingeniería en Administración Hotelera Internacional|438.9|10|40|10|30|0|||10
+5|Ingeniería en Automatización y Robótica (Santiago)|519.4|30|10|10|35|5|||10
+5|Ingeniería en Automatización y Robótica (Concepción)|467.45|30|10|10|35|5|||10
+5|Ingeniería en Biotecnología (Santiago)|461.45|20|25|10|20|5|20|0|
+5|Ingeniería en Biotecnología (Viña del Mar)|502.1|20|25|10|20|5|20|0|
+5|Ingeniería en Computación e Informática (Santiago)|438.5|30|15|10|30|5|||10
+5|Ingeniería en Computación e Informática (Viña del Mar)|454.25|30|15|10|30|5|||10
+5|Ingeniería en Construcción|399.55|30|15|10|30|5|||10
+5|Ingeniería en Marina Mercante (Viña del Mar)|486.9|30|15|10|30|5|||10
+5|Ingeniería en Marina Mercante (Concepción)|459|30|15|10|30|5|||10
+5|Ingeniería en Negocios Internacionales (Santiago)|559.5|10|40|10|30|0|||10
+5|Ingeniería en Negocios Internacionales (Concepción)|474.8|10|40|10|30|0|||10
+5|Ingeniería en Negocios Internacionales (Viña del Mar)|476.8|10|40|10|30|0|||10
+5|Ingeniería en Turismo y Hotelería (Santiago)|461.7|10|40|10|30|0|||10
+5|Ingeniería en Turismo y Hotelería (Viña del Mar)|502.4|10|40|10|30|0|||10
+5|Ingeniería Física|553|20|25|10|30|5|10|0|
+5|Ingeniería Industrial|474.95|30|15|10|30|5|||10
+5|International Business|696.3|10|40|10|30|0|||10
+5|Kinesiología (Santiago)|407.3|10|40|20|20|0|10|0|
+5|Kinesiología (Viña del Mar)|411.2|10|40|20|20|0|10|0|
+5|Kinesiología (Concepción)|456.8|10|40|20|20|0|10|0|
+5|Licenciatura en Astronomía (Santiago)|466.3|10|10|10|60|0|10|0|
+5|Licenciatura en Astronomía (Concepción)|457.6|10|10|10|60|0|10|0|
+5|Licenciatura en Física|480.1|20|30|10|30|0|10|0|
+5|Licenciatura en Historia|455|20|30|20|20|0|||10
+5|Licenciatura en Letras|524.3|20|30|20|20|0|||10
+5|Medicina (Santiago)|910.55|10|30|15|20|0|25|0|
+5|Medicina (Viña del Mar)|890.5|10|30|15|20|0|25|0|
+5|Medicina (Concepción)|888.7|10|30|15|20|0|25|0|
+5|Medicina Veterinaria (Santiago)|421.7|20|10|10|30|0|30|0|
+5|Medicina Veterinaria (Viña del Mar)|416.3|20|10|10|30|0|30|0|
+5|Medicina Veterinaria (Concepción)|423|20|10|10|30|0|30|0|
+5|Nutrición y Dietética (Santiago)|446.2|20|30|10|30|0|10|0|
+5|Nutrición y Dietética (Viña del Mar)|427.8|20|30|10|30|0|10|0|
+5|Nutrición y Dietética (Concepción)|415.8|20|30|10|30|0|10|0|
+5|Obstetricia (Concepción)|579.2|10|10|10|40|0|30|0|
+5|Obstetricia (Santiago)|591.8|10|10|10|40|0|30|0|
+5|Obstetricia (Viña del Mar)|569.1|10|10|10|40|0|30|0|
+5|Odontología (Santiago)|619.4|10|40|10|15|0|25|0|
+5|Odontología (Viña del Mar)|530.6|10|40|10|15|0|25|0|
+5|Odontología (Concepción)|502.75|10|40|10|15|0|25|0|
+5|Pedagogía Educación Física (Santiago)|385.9|20|30|10|30|0|||10
+5|Pedagogía Educación Física (Viña del Mar)|484.3|20|30|10|30|0|||10
+5|Pedagogía en Inglés para la Enseñanza Básica y Media (Santiago)|515.75|20|30|15|20|0|||15
+5|Pedagogía en Inglés para la Enseñanza Básica y Media (Concepción)|492.7|20|30|15|20|0|||15
+5|Pedagogía en Inglés para la Enseñanza Básica y Media (Viña del Mar)|585|20|30|15|20|0|||15
+5|Periodismo|446.05|20|30|25|15|0|||10
+5|Psicología (Santiago)|513.8|10|20|40|10|0|||20
+5|Psicología (Viña del Mar)|449.6|10|20|40|10|0|||20
+5|Psicología (Concepción)|436|10|20|40|10|0|||20
+5|Psicopedagogía (Santiago)|458.4|20|30|20|20|0|||10
+5|Psicopedagogía (Viña del Mar)|470.9|20|30|20|20|0|||10
+5|Publicidad (Santiago)|436.8|30|20|30|10|0|||10
+5|Publicidad (Concepción)|529.9|30|20|30|10|0|||10
+5|Química y Farmacia (Santiago)|725.9|20|30|10|30|0|10|0|
+5|Química y Farmacia (Viña del Mar)|641.9|20|30|10|30|0|10|0|
+5|Química y Farmacia (Concepción)|699.4|20|30|10|30|0|10|0|
+5|Sociología|529.7|20|30|10|20|0|||20
+5|Tecnología Médica (Santiago)|435.8|20|30|10|30|0|10|0|
+5|Tecnología Médica (Viña del Mar)|440.5|20|30|10|30|0|10|0|
+5|Tecnología Médica (Concepción)|462|20|30|10|30|0|10|0|
+5|Terapia Ocupacional (Santiago)|454.7|20|30|20|20|0|||10
+5|Terapia Ocupacional (Viña del Mar)|469.2|20|30|20|20|0|||10
+5|Terapia Ocupacional (Concepción)|441.3|20|30|20|20|0|||10
+5|Trabajo Social (Santiago)|493|30|20|30|10|0|||10
+5|Trabajo Social (Viña del Mar)|490|30|20|30|10|0|||10
+6|Administración Pública|511.85|10|20|30|25|0|||15
+6|Agronomía (Santiago)|484.15|10|10|35|35|0|||10
+6|Agronomía (Temuco)|562.4|10|30|25|25|0|||10
+6|Animación Digital (Santiago)|649.4|10|20|35|25|0|||10
+6|Animación Digital (Temuco)|650.7|10|20|35|25|0|||10
+6|Arquitectura (Santiago)|471.1|10|20|20|30|0|||20
+6|Arquitectura (Temuco)|564.5|10|15|25|25|0|||25
+6|Biotecnología|625.6|10|10|25|35|0|20|0|
+6|Cine|582.8|10|30|30|15|0|||15
+6|Derecho (Temuco)|582.1|20|50|10|10|0|||10
+6|Derecho (Santiago)|444.2|10|10|50|10|0|||20
+6|Diseño Mención Gráfico, Industrial o Ambientes|683.9|10|10|40|10|0|||30
+6|Enfermería (Temuco)|677.2|10|30|20|20|0|||20
+6|Enfermería (Santiago)|537|10|15|35|30|0|||10
+6|Entrenador Deportivo|462.35|10|30|20|20|0|||20
+6|Fonoaudiología (Temuco)|537.2|30|40|10|10|0|||10
+6|Fonoaudiología (Santiago)|571|10|30|25|20|0|||15
+6|Geología|661.6|10|30|20|20|0|||20
+6|Ingeniería Civil Electrónica|594.95|10|10|20|50|0|||10
+6|Ingeniería Civil en Computación e Informática|663.35|10|10|10|55|5|||10
+6|Ingeniería Civil en Minas|616.15|10|10|10|55|5|||10
+6|Ingeniería Civil Industrial (Temuco)|517.35|10|10|10|55|5|||10
+6|Ingeniería Civil Industrial (Santiago)|561.9|10|10|10|55|5|||10
+6|Ingeniería Comercial (Temuco)|420.25|10|20|10|45|5|||10
+6|Ingeniería Comercial (Santiago)|483.15|10|10|20|50|0|||10
+6|Ingeniería en Administración|558.2|10|20|15|35|0|||20
+6|Ingeniería en Ciencia de Datos|531.55|10|30|15|25|0|||20
+6|Ingeniería en Construcción (Temuco)|461.35|10|20|10|45|5|||10
+6|Ingeniería en Construcción (Santiago)|616|10|20|10|45|5|||10
+6|Kinesiología (Santiago)|904.85|10|20|10|45|5|||10
+6|Kinesiología (Temuco)|873.5|20|50|10|10|0|||10
+6|Medicina (Santiago)|660|10|10|20|45|0|||15
+6|Medicina (Temuco)|675.05|10|30|20|20|0|||20
+6|Medicina Veterinaria (Santiago)|518.4|10|20|15|25|0|30|0|
+6|Medicina Veterinaria (Temuco)|561.9|10|20|15|25|0|30|0|
+6|Nutrición y Dietética (Santiago)|681.95|10|20|20|35|0|||15
+6|Nutrición y Dietética (Temuco)|692|10|30|25|25|0|||10
+6|Obstetricia y Puericultura (Santiago)|744.5|10|30|20|20|0|||20
+6|Obstetricia y Puericultura (Temuco)|682.6|10|30|20|20|0|||20
+6|Odontología|651.9|10|30|20|20|0|||20
+6|Pedagogía en Educación Física, Deportes y Recreación para Educación Básica y Media|586.1|10|20|20|40|0|||10
+6|Psicología (Santiago)|654|10|30|20|20|0|||20
+6|Psicología (Temuco)|682.05|10|10|35|35|0|||10
+6|Tecnología Médica (Santiago)|538.8|10|10|50|20|0|||10
+6|Tecnología Médica (Temuco)|571.8|10|20|40|20|0|||10
