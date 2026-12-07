@@ -1,64 +1,68 @@
 #!/usr/bin/env bash
-# Descarga las imágenes de la página a la carpeta img/ (ejecutar una vez, antes de mover Moodle a otro dominio).
+# Cloudflare Pages ejecuta este script en cada publicación (comando de compilación):
+# descarga las imágenes desde Moodle a la carpeta img/ y Cloudflare las sirve desde ahí.
+# Si Moodle cambia de dirección, basta con cambiar ORIGEN.
 set -euo pipefail
 cd "$(dirname "$0")"
+ORIGEN="${ORIGEN:-https://preumonteclaro.cl}"
 mkdir -p img
-curl -fsSL -o 'img/logo-monte-claro.png' 'https://preumonteclaro.cl/pluginfile.php/1/theme_remui/logo/1741872615/logo-pmc-white%201.png'
-curl -fsSL -o 'img/favicon.png' 'https://preumonteclaro.cl/pluginfile.php/1/theme_remui/faviconurl/1741872615/Favicon2_MonteClaro.png'
-curl -fsSL -o 'img/portada-2400.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/921263305/lp-portada-2400-1the.webp'
-curl -fsSL -o 'img/portada-1600.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/741622107/lp-portada-1600-1the.webp'
-curl -fsSL -o 'img/portada-900.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/232241393/lp-portada-900-1the.webp'
-curl -fsSL -o 'img/personalizacion.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/722074133/Personalizacion-opt-8bpeg.webp'
-curl -fsSL -o 'img/excelencia.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/490475077/Excelencia-academica-opt-2id2g.webp'
-curl -fsSL -o 'img/disciplina.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/732114456/Disciplina-opt-dui8a.webp'
-curl -fsSL -o 'img/intensivo-1.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/484738431/lp-hero-a-1400-pfrs.webp'
-curl -fsSL -o 'img/intensivo-2.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/634032570/lp-grupo2-1200-ezzf.webp'
-curl -fsSL -o 'img/plan-presencial.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/556046628/Foto-Presencial-LP-opt-psrwt.webp'
-curl -fsSL -o 'img/colegio-01.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/147977906/lp-logo-01-pfrs.webp'
-curl -fsSL -o 'img/colegio-02.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/441199200/lp-logo-02-pfrs.webp'
-curl -fsSL -o 'img/colegio-03.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/137062791/lp-logo-03-pfrs.webp'
-curl -fsSL -o 'img/colegio-04.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/466262686/lp-logo-04-pfrs.webp'
-curl -fsSL -o 'img/colegio-05.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/676029238/lp-logo-05-pfrs.webp'
-curl -fsSL -o 'img/colegio-06.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/303671233/lp-logo-06-pfrs.webp'
-curl -fsSL -o 'img/colegio-07.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/744065977/lp-logo-07-pfrs.webp'
-curl -fsSL -o 'img/colegio-08.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/147550465/lp-logo-08-pfrs.webp'
-curl -fsSL -o 'img/colegio-09.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/705634698/lp-logo-09-pfrs.webp'
-curl -fsSL -o 'img/colegio-10.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/326403905/lp-logo-10-pfrs.webp'
-curl -fsSL -o 'img/colegio-11.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/670512995/lp-logo-11-pfrs.webp'
-curl -fsSL -o 'img/colegio-12.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/271665043/lp-logo-12-pfrs.webp'
-curl -fsSL -o 'img/colegio-13.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/194989654/lp-logo-13-pfrs.webp'
-curl -fsSL -o 'img/colegio-14.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/905646829/lp-logo-14-pfrs.webp'
-curl -fsSL -o 'img/colegio-15.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/684060698/lp-logo-15-pfrs.webp'
-curl -fsSL -o 'img/colegio-16.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/302836223/lp-logo-16-pfrs.webp'
-curl -fsSL -o 'img/colegio-17.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/497344460/lp-logo-17-pfrs.webp'
-curl -fsSL -o 'img/colegio-18.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/774128903/lp-logo-18-pfrs.webp'
-curl -fsSL -o 'img/colegio-19.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/456428816/lp-logo-19-pfrs.webp'
-curl -fsSL -o 'img/profe-01.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/856285866/Captura-de-pantalla-2026-03-29-a-la-s-5-10-21-p-m-opt-qmsx0.webp'
-curl -fsSL -o 'img/profe-02.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/927576292/bersezio-opt-05i4o.webp'
-curl -fsSL -o 'img/profe-03.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/298157168/Captura-de-pantalla-2026-03-29-a-la-s-5-32-46-p-m-opt-cckza.webp'
-curl -fsSL -o 'img/profe-04.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/949849926/Captura-de-pantalla-2025-03-12-a-la-s-5-14-11-p-m-opt-xh9nh.webp'
-curl -fsSL -o 'img/profe-05.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/137450455/Captura-de-pantalla-2025-03-12-a-la-s-4-38-36-p-m-opt-v4ra1.webp'
-curl -fsSL -o 'img/profe-06.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/153428346/Captura-de-pantalla-2026-03-29-a-la-s-5-42-26-p-m-opt-nri5n.webp'
-curl -fsSL -o 'img/profe-07.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/830717495/Captura-de-pantalla-2026-03-29-a-la-s-5-36-50-p-m-opt-z3z0s.webp'
-curl -fsSL -o 'img/profe-08.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/308806741/Captura-de-pantalla-2025-03-12-a-la-s-5-00-44-p-m-opt-7iv42.webp'
-curl -fsSL -o 'img/profe-09.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/914275103/Captura-de-pantalla-2026-03-29-a-la-s-5-15-55-p-m-opt-99314.webp'
-curl -fsSL -o 'img/profe-10.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/963003228/Captura-de-pantalla-2026-03-29-a-la-s-5-38-37-p-m-opt-8amus.webp'
-curl -fsSL -o 'img/profe-12.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/129921118/Rodrigo-de-la-Fuente-opt-uposh.webp'
-curl -fsSL -o 'img/profe-13.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/131113214/Captura-de-pantalla-2026-03-29-a-la-s-5-43-24-p-m-opt-2fqjl.webp'
-curl -fsSL -o 'img/alumno-01.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/623515633/4-opt-pml4e.webp'
-curl -fsSL -o 'img/alumno-02.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/646063867/1-opt-e1z2o.webp'
-curl -fsSL -o 'img/alumno-03.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/249723864/5-opt-od75d.webp'
-curl -fsSL -o 'img/alumno-04.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/761722660/2-opt-d9dcj.webp'
-curl -fsSL -o 'img/alumno-05.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/753664498/daniel_ortegon.jpg'
-curl -fsSL -o 'img/alumno-06.webp' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/456752827/3-opt-1ekma.webp'
-curl -fsSL -o 'img/alumno-07.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/76659898/santiago_kattan.jpg'
-curl -fsSL -o 'img/alumno-08.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/871789225/benjamin_rivera.jpg'
-curl -fsSL -o 'img/alumno-10.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/173451496/sofia_aljaro.jpg'
-curl -fsSL -o 'img/alumno-11.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/69313022/ana_larrive.jpg'
-curl -fsSL -o 'img/alumno-12.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/503046047/josefina_huidobro.jpg'
-curl -fsSL -o 'img/alumno-13.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/694212493/mateo_leiva.jpg'
-curl -fsSL -o 'img/alumno-14.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/254869195/catalina_araneda.jpg'
-curl -fsSL -o 'img/alumno-15.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/436253557/mara_contador.jpg'
-curl -fsSL -o 'img/alumno-16.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/489237451/victoria_ramirez.jpg'
-curl -fsSL -o 'img/alumno-17.jpg' 'https://preumonteclaro.cl/pluginfile.php/1/local_edwiserpagebuilder/media/961520059/jose_miguel_baeza.jpg'
-echo "Listo: $(ls img | wc -l) imágenes descargadas en img/"
+curl -fsSL --retry 3 -o "img/logo-monte-claro.png" "$ORIGEN/pluginfile.php/1/theme_remui/logo/1741872615/logo-pmc-white%201.png" || echo "AVISO: no se pudo descargar logo-monte-claro.png"
+curl -fsSL --retry 3 -o "img/favicon.png" "$ORIGEN/pluginfile.php/1/theme_remui/faviconurl/1741872615/Favicon2_MonteClaro.png" || echo "AVISO: no se pudo descargar favicon.png"
+curl -fsSL --retry 3 -o "img/portada-2400.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/921263305/lp-portada-2400-1the.webp" || echo "AVISO: no se pudo descargar portada-2400.webp"
+curl -fsSL --retry 3 -o "img/portada-1600.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/741622107/lp-portada-1600-1the.webp" || echo "AVISO: no se pudo descargar portada-1600.webp"
+curl -fsSL --retry 3 -o "img/portada-900.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/232241393/lp-portada-900-1the.webp" || echo "AVISO: no se pudo descargar portada-900.webp"
+curl -fsSL --retry 3 -o "img/personalizacion.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/722074133/Personalizacion-opt-8bpeg.webp" || echo "AVISO: no se pudo descargar personalizacion.webp"
+curl -fsSL --retry 3 -o "img/excelencia.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/490475077/Excelencia-academica-opt-2id2g.webp" || echo "AVISO: no se pudo descargar excelencia.webp"
+curl -fsSL --retry 3 -o "img/disciplina.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/732114456/Disciplina-opt-dui8a.webp" || echo "AVISO: no se pudo descargar disciplina.webp"
+curl -fsSL --retry 3 -o "img/intensivo-1.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/484738431/lp-hero-a-1400-pfrs.webp" || echo "AVISO: no se pudo descargar intensivo-1.webp"
+curl -fsSL --retry 3 -o "img/intensivo-2.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/634032570/lp-grupo2-1200-ezzf.webp" || echo "AVISO: no se pudo descargar intensivo-2.webp"
+curl -fsSL --retry 3 -o "img/plan-presencial.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/556046628/Foto-Presencial-LP-opt-psrwt.webp" || echo "AVISO: no se pudo descargar plan-presencial.webp"
+curl -fsSL --retry 3 -o "img/colegio-01.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/147977906/lp-logo-01-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-01.webp"
+curl -fsSL --retry 3 -o "img/colegio-02.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/441199200/lp-logo-02-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-02.webp"
+curl -fsSL --retry 3 -o "img/colegio-03.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/137062791/lp-logo-03-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-03.webp"
+curl -fsSL --retry 3 -o "img/colegio-04.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/466262686/lp-logo-04-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-04.webp"
+curl -fsSL --retry 3 -o "img/colegio-05.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/676029238/lp-logo-05-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-05.webp"
+curl -fsSL --retry 3 -o "img/colegio-06.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/303671233/lp-logo-06-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-06.webp"
+curl -fsSL --retry 3 -o "img/colegio-07.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/744065977/lp-logo-07-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-07.webp"
+curl -fsSL --retry 3 -o "img/colegio-08.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/147550465/lp-logo-08-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-08.webp"
+curl -fsSL --retry 3 -o "img/colegio-09.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/705634698/lp-logo-09-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-09.webp"
+curl -fsSL --retry 3 -o "img/colegio-10.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/326403905/lp-logo-10-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-10.webp"
+curl -fsSL --retry 3 -o "img/colegio-11.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/670512995/lp-logo-11-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-11.webp"
+curl -fsSL --retry 3 -o "img/colegio-12.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/271665043/lp-logo-12-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-12.webp"
+curl -fsSL --retry 3 -o "img/colegio-13.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/194989654/lp-logo-13-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-13.webp"
+curl -fsSL --retry 3 -o "img/colegio-14.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/905646829/lp-logo-14-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-14.webp"
+curl -fsSL --retry 3 -o "img/colegio-15.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/684060698/lp-logo-15-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-15.webp"
+curl -fsSL --retry 3 -o "img/colegio-16.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/302836223/lp-logo-16-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-16.webp"
+curl -fsSL --retry 3 -o "img/colegio-17.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/497344460/lp-logo-17-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-17.webp"
+curl -fsSL --retry 3 -o "img/colegio-18.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/774128903/lp-logo-18-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-18.webp"
+curl -fsSL --retry 3 -o "img/colegio-19.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/456428816/lp-logo-19-pfrs.webp" || echo "AVISO: no se pudo descargar colegio-19.webp"
+curl -fsSL --retry 3 -o "img/profe-01.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/856285866/Captura-de-pantalla-2026-03-29-a-la-s-5-10-21-p-m-opt-qmsx0.webp" || echo "AVISO: no se pudo descargar profe-01.webp"
+curl -fsSL --retry 3 -o "img/profe-02.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/927576292/bersezio-opt-05i4o.webp" || echo "AVISO: no se pudo descargar profe-02.webp"
+curl -fsSL --retry 3 -o "img/profe-03.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/298157168/Captura-de-pantalla-2026-03-29-a-la-s-5-32-46-p-m-opt-cckza.webp" || echo "AVISO: no se pudo descargar profe-03.webp"
+curl -fsSL --retry 3 -o "img/profe-04.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/949849926/Captura-de-pantalla-2025-03-12-a-la-s-5-14-11-p-m-opt-xh9nh.webp" || echo "AVISO: no se pudo descargar profe-04.webp"
+curl -fsSL --retry 3 -o "img/profe-05.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/137450455/Captura-de-pantalla-2025-03-12-a-la-s-4-38-36-p-m-opt-v4ra1.webp" || echo "AVISO: no se pudo descargar profe-05.webp"
+curl -fsSL --retry 3 -o "img/profe-06.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/153428346/Captura-de-pantalla-2026-03-29-a-la-s-5-42-26-p-m-opt-nri5n.webp" || echo "AVISO: no se pudo descargar profe-06.webp"
+curl -fsSL --retry 3 -o "img/profe-07.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/830717495/Captura-de-pantalla-2026-03-29-a-la-s-5-36-50-p-m-opt-z3z0s.webp" || echo "AVISO: no se pudo descargar profe-07.webp"
+curl -fsSL --retry 3 -o "img/profe-08.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/308806741/Captura-de-pantalla-2025-03-12-a-la-s-5-00-44-p-m-opt-7iv42.webp" || echo "AVISO: no se pudo descargar profe-08.webp"
+curl -fsSL --retry 3 -o "img/profe-09.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/914275103/Captura-de-pantalla-2026-03-29-a-la-s-5-15-55-p-m-opt-99314.webp" || echo "AVISO: no se pudo descargar profe-09.webp"
+curl -fsSL --retry 3 -o "img/profe-10.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/963003228/Captura-de-pantalla-2026-03-29-a-la-s-5-38-37-p-m-opt-8amus.webp" || echo "AVISO: no se pudo descargar profe-10.webp"
+curl -fsSL --retry 3 -o "img/profe-12.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/129921118/Rodrigo-de-la-Fuente-opt-uposh.webp" || echo "AVISO: no se pudo descargar profe-12.webp"
+curl -fsSL --retry 3 -o "img/profe-13.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/131113214/Captura-de-pantalla-2026-03-29-a-la-s-5-43-24-p-m-opt-2fqjl.webp" || echo "AVISO: no se pudo descargar profe-13.webp"
+curl -fsSL --retry 3 -o "img/alumno-01.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/623515633/4-opt-pml4e.webp" || echo "AVISO: no se pudo descargar alumno-01.webp"
+curl -fsSL --retry 3 -o "img/alumno-02.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/646063867/1-opt-e1z2o.webp" || echo "AVISO: no se pudo descargar alumno-02.webp"
+curl -fsSL --retry 3 -o "img/alumno-03.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/249723864/5-opt-od75d.webp" || echo "AVISO: no se pudo descargar alumno-03.webp"
+curl -fsSL --retry 3 -o "img/alumno-04.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/761722660/2-opt-d9dcj.webp" || echo "AVISO: no se pudo descargar alumno-04.webp"
+curl -fsSL --retry 3 -o "img/alumno-05.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/753664498/daniel_ortegon.jpg" || echo "AVISO: no se pudo descargar alumno-05.jpg"
+curl -fsSL --retry 3 -o "img/alumno-06.webp" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/456752827/3-opt-1ekma.webp" || echo "AVISO: no se pudo descargar alumno-06.webp"
+curl -fsSL --retry 3 -o "img/alumno-07.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/76659898/santiago_kattan.jpg" || echo "AVISO: no se pudo descargar alumno-07.jpg"
+curl -fsSL --retry 3 -o "img/alumno-08.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/871789225/benjamin_rivera.jpg" || echo "AVISO: no se pudo descargar alumno-08.jpg"
+curl -fsSL --retry 3 -o "img/alumno-10.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/173451496/sofia_aljaro.jpg" || echo "AVISO: no se pudo descargar alumno-10.jpg"
+curl -fsSL --retry 3 -o "img/alumno-11.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/69313022/ana_larrive.jpg" || echo "AVISO: no se pudo descargar alumno-11.jpg"
+curl -fsSL --retry 3 -o "img/alumno-12.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/503046047/josefina_huidobro.jpg" || echo "AVISO: no se pudo descargar alumno-12.jpg"
+curl -fsSL --retry 3 -o "img/alumno-13.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/694212493/mateo_leiva.jpg" || echo "AVISO: no se pudo descargar alumno-13.jpg"
+curl -fsSL --retry 3 -o "img/alumno-14.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/254869195/catalina_araneda.jpg" || echo "AVISO: no se pudo descargar alumno-14.jpg"
+curl -fsSL --retry 3 -o "img/alumno-15.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/436253557/mara_contador.jpg" || echo "AVISO: no se pudo descargar alumno-15.jpg"
+curl -fsSL --retry 3 -o "img/alumno-16.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/489237451/victoria_ramirez.jpg" || echo "AVISO: no se pudo descargar alumno-16.jpg"
+curl -fsSL --retry 3 -o "img/alumno-17.jpg" "$ORIGEN/pluginfile.php/1/local_edwiserpagebuilder/media/961520059/jose_miguel_baeza.jpg" || echo "AVISO: no se pudo descargar alumno-17.jpg"
+N=$(ls img | wc -l); echo "Listo: $N imágenes descargadas en img/"
+if [ "$N" -lt 53 ]; then echo "ERROR: faltan demasiadas imágenes; no se publica"; exit 1; fi
