@@ -59,8 +59,12 @@ header.nav.small .brand img{height:44px}
 .nav nav a:hover{color:#fff}
 .nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .nav .aula{color:#dfe5f7;font-size:14px;text-decoration:none;white-space:nowrap}
-@media(max-width:1360px){.nav nav{display:none}.nav .aula{margin-left:auto}}
-@media(max-width:520px){.nav .aula{display:none}.nav .btn{margin-left:auto;padding:0 14px}}
+@media(min-width:1181px) and (max-width:1360px){.nav .brand img{height:60px}.nav nav{gap:14px}.nav nav a{font-size:14px}}
+.menu-btn{display:none;align-items:center;gap:8px;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:8px;min-height:44px;padding:0 14px;font:600 15px Inter,system-ui,sans-serif;cursor:pointer;flex:none}
+.menu-btn span{display:block;width:18px;height:2px;background:#fff;box-shadow:0 6px 0 #fff,0 -6px 0 #fff}
+.nav nav .solo-menu{display:none}
+@media(max-width:1180px){.nav nav{display:none}.nav .aula{margin-left:auto}.menu-btn{display:inline-flex}.nav nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;background:var(--navy);padding:6px 0 14px;box-shadow:0 12px 24px rgba(0,0,0,.25);max-height:calc(100vh - 150px);overflow-y:auto}.nav nav.open a{padding:15px 24px;font-size:17px;border-top:1px solid rgba(255,255,255,.08)}.nav nav.open .solo-menu{display:block;color:var(--green)}}
+@media(max-width:520px){.nav .aula{display:none}.menu-btn{margin-left:auto}}
 /* hero: foto nítida, sin velo, como la portada original */
 .hero{position:relative;background:#dfe6ee}
 .hero picture img{width:100%;height:auto;aspect-ratio:16/9;max-height:calc(100vh - 110px);object-fit:cover;object-position:center 40%}
@@ -211,11 +215,12 @@ footer.site img{height:34px;width:auto}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Preuniversitario Monte Claro, inicio"><img src="img/logo-monte-claro.png" alt="Preuniversitario Monte Claro" width="320" height="76"></a>
-    <nav aria-label="Secciones">
-      <a href="#metodo">Metodología</a><a href="#simulador">Simulador</a><a href="#plan">Precios</a><a href="#profesores">Profesores</a><a href="#testimonios">Testimonios</a><a href="#faq">Preguntas</a>
+    <nav id="menu-secciones" aria-label="Secciones">
+      <a href="#metodo">Metodología</a><a href="#simulador">Simulador</a><a href="#plan">Precios</a><a href="#profesores">Profesores</a><a href="#testimonios">Testimonios</a><a href="#faq">Preguntas</a><a class="solo-menu" href="https://aula.preumonteclaro.cl/login/index.php">Ingresar al aula</a>
     </nav>
     <a class="aula" href="https://aula.preumonteclaro.cl/login/index.php">Ingresar al aula</a>
     <a class="btn btn-green" href="https://calendly.com/agustin-niu/entrevista-preuniversitario-mote-claro">Agenda tu entrevista</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-secciones"><span aria-hidden="true"></span>Menú</button>
   </div>
 </header>
 
@@ -540,6 +545,9 @@ footer.site img{height:34px;width:auto}
 }
 {
   const hd = document.querySelector('header.nav');
+  const mb = document.querySelector('.menu-btn'), mn = document.getElementById('menu-secciones');
+  mb.addEventListener('click', () => { const a = mn.classList.toggle('open'); mb.setAttribute('aria-expanded', a); });
+  mn.addEventListener('click', e => { if (e.target.closest('a')) { mn.classList.remove('open'); mb.setAttribute('aria-expanded', false); } });
   const onS = () => hd.classList.toggle('small', window.scrollY > 40);
   addEventListener('scroll', onS, {passive: true}); onS();
 }
