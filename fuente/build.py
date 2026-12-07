@@ -11,7 +11,7 @@ import html, json, pathlib
 OUT = pathlib.Path(__file__).parent / "build"
 OUT.mkdir(exist_ok=True)
 
-SITE = "https://preumonteclaro.cl"
+SITE = "https://aula.preumonteclaro.cl"
 MEDIA = SITE + "/pluginfile.php/1/local_edwiserpagebuilder/media/"
 CAL = "https://calendly.com/agustin-niu/entrevista-preuniversitario-mote-claro"
 WA = "https://wa.me/56994456355"
@@ -705,9 +705,9 @@ IMAGENES_LOCALES = True
 if not IMAGENES_LOCALES:
     (OUT / "index.html").write_text(preview, encoding="utf-8")
 
-sh = ["#!/usr/bin/env bash", "# Cloudflare Pages ejecuta este script en cada publicación (comando de compilación):", "# descarga las imágenes desde Moodle a la carpeta img/ y Cloudflare las sirve desde ahí.", "# Si Moodle cambia de dirección, basta con cambiar ORIGEN.", "set -euo pipefail", 'cd "$(dirname "$0")"', 'ORIGEN="${ORIGEN:-https://preumonteclaro.cl}"', "mkdir -p img"]
+sh = ["#!/usr/bin/env bash", "# Cloudflare Pages ejecuta este script en cada publicación (comando de compilación):", "# descarga las imágenes desde Moodle a la carpeta img/ y Cloudflare las sirve desde ahí.", "# Si Moodle cambia de dirección, basta con cambiar ORIGEN.", "set -euo pipefail", 'cd "$(dirname "$0")"', 'ORIGEN="${ORIGEN:-https://aula.preumonteclaro.cl}"', "mkdir -p img"]
 for local, src in IMGS.items():
-    rel = src.replace("https://preumonteclaro.cl", "")
+    rel = src.replace(SITE, "")
     sh.append(f'curl -fsSL --retry 3 -o "img/{local}" "$ORIGEN{rel}" || echo "AVISO: no se pudo descargar {local}"')
 sh.append('N=$(ls img | wc -l); echo "Listo: $N imágenes descargadas en img/"')
 sh.append(f'if [ "$N" -lt {len(IMGS)-5} ]; then echo "ERROR: faltan demasiadas imágenes; no se publica"; exit 1; fi')
