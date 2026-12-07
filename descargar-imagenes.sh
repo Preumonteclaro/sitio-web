@@ -4,7 +4,7 @@
 # Si Moodle cambia de dirección, basta con cambiar ORIGEN.
 set -euo pipefail
 cd "$(dirname "$0")"
-ORIGEN="${ORIGEN:-https://preumonteclaro.cl}"
+ORIGEN="${ORIGEN:-https://aula.preumonteclaro.cl}"
 mkdir -p img
 curl -fsSL --retry 3 -o "img/logo-monte-claro.png" "$ORIGEN/pluginfile.php/1/theme_remui/logo/1741872615/logo-pmc-white%201.png" || echo "AVISO: no se pudo descargar logo-monte-claro.png"
 curl -fsSL --retry 3 -o "img/favicon.png" "$ORIGEN/pluginfile.php/1/theme_remui/faviconurl/1741872615/Favicon2_MonteClaro.png" || echo "AVISO: no se pudo descargar favicon.png"

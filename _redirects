@@ -1,24 +1,24 @@
-# Si alguien entra a www.preumonteclaro.cl con una ruta de Moodle, lo lleva al aula (preumonteclaro.cl).
-# El aula se queda en preumonteclaro.cl (sin www); la página de ventas vive en www.
+# Si alguien entra a www.preumonteclaro.cl con una ruta de Moodle, lo lleva al aula (aula.preumonteclaro.cl).
+# El aula vive en aula.preumonteclaro.cl; la página de ventas en www (y preumonteclaro.cl redirige a www).
 # Se usa 308 (permanente y conserva el tipo de envío), para que también funcione la app de Moodle.
 /simulador-puntaje-paes   https://www.preumonteclaro.cl/#simulador 301
-/login/*                  https://preumonteclaro.cl/login/:splat 308
-/my/*                     https://preumonteclaro.cl/my/:splat 308
-/course/*                 https://preumonteclaro.cl/course/:splat 308
-/mod/*                    https://preumonteclaro.cl/mod/:splat 308
-/user/*                   https://preumonteclaro.cl/user/:splat 308
-/grade/*                  https://preumonteclaro.cl/grade/:splat 308
-/calendar/*               https://preumonteclaro.cl/calendar/:splat 308
-/message/*                https://preumonteclaro.cl/message/:splat 308
-/admin/*                  https://preumonteclaro.cl/admin/:splat 308
-/local/*                  https://preumonteclaro.cl/local/:splat 308
-/blocks/*                 https://preumonteclaro.cl/blocks/:splat 308
-/theme/*                  https://preumonteclaro.cl/theme/:splat 308
-/lib/*                    https://preumonteclaro.cl/lib/:splat 308
-/webservice/*             https://preumonteclaro.cl/webservice/:splat 308
-/question/*               https://preumonteclaro.cl/question/:splat 308
-/report/*                 https://preumonteclaro.cl/report/:splat 308
-/badges/*                 https://preumonteclaro.cl/badges/:splat 308
-/enrol/*                  https://preumonteclaro.cl/enrol/:splat 308
-/pluginfile.php/*         https://preumonteclaro.cl/pluginfile.php/:splat 308
-/webservice               https://preumonteclaro.cl/webservice 308
+/login/*                  https://aula.preumonteclaro.cl/login/:splat 308
+/my/*                     https://aula.preumonteclaro.cl/my/:splat 308
+/course/*                 https://aula.preumonteclaro.cl/course/:splat 308
+/mod/*                    https://aula.preumonteclaro.cl/mod/:splat 308
+/user/*                   https://aula.preumonteclaro.cl/user/:splat 308
+/grade/*                  https://aula.preumonteclaro.cl/grade/:splat 308
+/calendar/*               https://aula.preumonteclaro.cl/calendar/:splat 308
+/message/*                https://aula.preumonteclaro.cl/message/:splat 308
+/admin/*                  https://aula.preumonteclaro.cl/admin/:splat 308
+/local/*                  https://aula.preumonteclaro.cl/local/:splat 308
+/blocks/*                 https://aula.preumonteclaro.cl/blocks/:splat 308
+/theme/*                  https://aula.preumonteclaro.cl/theme/:splat 308
+/lib/*                    https://aula.preumonteclaro.cl/lib/:splat 308
+/webservice/*             https://aula.preumonteclaro.cl/webservice/:splat 308
+/question/*               https://aula.preumonteclaro.cl/question/:splat 308
+/report/*                 https://aula.preumonteclaro.cl/report/:splat 308
+/badges/*                 https://aula.preumonteclaro.cl/badges/:splat 308
+/enrol/*                  https://aula.preumonteclaro.cl/enrol/:splat 308
+/pluginfile.php/*         https://aula.preumonteclaro.cl/pluginfile.php/:splat 308
+/webservice               https://aula.preumonteclaro.cl/webservice 308
