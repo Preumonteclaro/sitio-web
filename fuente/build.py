@@ -182,12 +182,12 @@ PAGE = f"""<!DOCTYPE html>
 <meta name="description" content="Preuniversitario presencial en La Dehesa para la PAES. Grupos de 6 a 10 alumnos, profesores de los mejores colegios y material elaborado por profesores con experiencia DEMRE. Agenda tu entrevista.">
 <meta property="og:title" content="Preuniversitario Monte Claro">
 <meta property="og:description" content="Grupos de 6 a 10 alumnos. El 84% de nuestros alumnos entra a su 1ra prioridad de carrera y universidad.">
-<meta property="og:image" content="{HERO_L}">
+<meta property="og:image" content="https://www.preumonteclaro.cl/{HERO_L}">
 <meta name="theme-color" content="#293d85">
 <link rel="canonical" href="https://www.preumonteclaro.cl/">
 <meta property="og:url" content="https://www.preumonteclaro.cl/">
 <meta property="og:type" content="website">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Preuniversitario Monte Claro","alternateName":"Preu Monte Claro","url":"https://www.preumonteclaro.cl/","logo":"https://preumonteclaro.cl/pluginfile.php/1/theme_remui/logo/1741872615/logo-pmc-white%201.png","telephone":"+56994456355","address":{{"@type":"PostalAddress","streetAddress":"Av. La Dehesa 1822, Local 203","addressLocality":"Lo Barnechea","addressRegion":"Región Metropolitana","addressCountry":"CL"}},"sameAs":["https://www.instagram.com/preumonteclaro"]}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Preuniversitario Monte Claro","alternateName":"Preu Monte Claro","url":"https://www.preumonteclaro.cl/","logo":"https://www.preumonteclaro.cl/img/logo-monte-claro.png","telephone":"+56994456355","address":{{"@type":"PostalAddress","streetAddress":"Av. La Dehesa 1822, Local 203","addressLocality":"Lo Barnechea","addressRegion":"Región Metropolitana","addressCountry":"CL"}},"sameAs":["https://www.instagram.com/preumonteclaro"]}}</script>
 <link rel="icon" href="{FAVICON}">
 <link rel="stylesheet" href="marca.css">
 <link rel="preload" as="image" href="{HERO_L}" imagesrcset="{HERO_S} 900w, {HERO_L} 1600w, {HERO_XL} 2400w" imagesizes="100vw" fetchpriority="high">
@@ -243,6 +243,9 @@ header.nav.small .brand img{{height:44px}}
 .hero .btn-navy{{min-height:46px;padding:0 24px;border-radius:6px;font-size:15px;letter-spacing:.02em;box-shadow:0 4px 14px rgba(0,0,0,.25)}}
 .hero h1{{color:#fff;font-size:clamp(24px,3.6vw,46px);margin:.45em 0 0;max-width:none;text-shadow:0 2px 6px rgba(0,0,0,.55),0 0 22px rgba(0,0,0,.35)}}
 @media(max-width:520px){{.hero .btn-navy{{min-height:40px;padding:0 16px;font-size:14px}}}}
+@media(max-width:700px){{.hero .over{{position:static;background:var(--navy);padding:20px 0 22px}}.hero .over .wrap{{display:flex;flex-direction:column;align-items:flex-start;gap:12px}}.hero h1{{margin:0;font-size:28px;text-shadow:none;order:-1}}.hero .btn-navy{{background:var(--green);box-shadow:none}}.hero .btn-navy:hover{{background:var(--green-d)}}}}
+@media(max-width:520px){{header.nav .btn{{display:none}}}}
+
 /* stats */
 .stats{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:-40px;position:relative;z-index:2}}
 .stat{{background:#fff;border-radius:var(--r);padding:24px 22px;box-shadow:0 10px 30px rgba(21,33,77,.12)}}
@@ -696,11 +699,18 @@ preview = PAGE
 for local, src in sorted(IMGS.items(), key=lambda kv: -len(kv[0])):
     preview = preview.replace('"img/' + local + '"', '"' + src + '"').replace("img/" + local + " ", src + " ")
 (OUT / "preview.html").write_text(preview, encoding="utf-8")
+# Por ahora las imágenes se sirven desde el sitio actual (Moodle). Para usar una carpeta img/ propia,
+# ejecutar descargar-imagenes.sh y cambiar IMAGENES_LOCALES a True.
+IMAGENES_LOCALES = True
+if not IMAGENES_LOCALES:
+    (OUT / "index.html").write_text(preview, encoding="utf-8")
 
-sh = ["#!/usr/bin/env bash", "# Descarga las imágenes de la página a la carpeta img/ (ejecutar una vez, antes de mover Moodle a otro dominio).", "set -euo pipefail", 'cd "$(dirname "$0")"', "mkdir -p img"]
+sh = ["#!/usr/bin/env bash", "# Cloudflare Pages ejecuta este script en cada publicación (comando de compilación):", "# descarga las imágenes desde Moodle a la carpeta img/ y Cloudflare las sirve desde ahí.", "# Si Moodle cambia de dirección, basta con cambiar ORIGEN.", "set -euo pipefail", 'cd "$(dirname "$0")"', 'ORIGEN="${ORIGEN:-https://preumonteclaro.cl}"', "mkdir -p img"]
 for local, src in IMGS.items():
-    sh.append(f"curl -fsSL -o 'img/{local}' '{src}'")
-sh.append('echo "Listo: $(ls img | wc -l) imágenes descargadas en img/"')
+    rel = src.replace("https://preumonteclaro.cl", "")
+    sh.append(f'curl -fsSL --retry 3 -o "img/{local}" "$ORIGEN{rel}" || echo "AVISO: no se pudo descargar {local}"')
+sh.append('N=$(ls img | wc -l); echo "Listo: $N imágenes descargadas en img/"')
+sh.append(f'if [ "$N" -lt {len(IMGS)-5} ]; then echo "ERROR: faltan demasiadas imágenes; no se publica"; exit 1; fi')
 (OUT / "descargar-imagenes.sh").write_text("\n".join(sh) + "\n", encoding="utf-8")
 (OUT / "imagenes.json").write_text(json.dumps(IMGS, ensure_ascii=False, indent=1), encoding="utf-8")
 print("imagenes:", len(IMGS), "html KB:", round(len(PAGE.encode()) / 1024, 1))
