@@ -1,7 +1,6 @@
 # Si alguien entra a www.preumonteclaro.cl con una ruta de Moodle, lo lleva al aula (aula.preumonteclaro.cl).
 # El aula vive en aula.preumonteclaro.cl; la página de ventas en www (y preumonteclaro.cl redirige a www).
 # Se usa 308 (permanente y conserva el tipo de envío), para que también funcione la app de Moodle.
-/simulador-puntaje-paes   https://www.preumonteclaro.cl/#simulador 301
 /login/*                  https://aula.preumonteclaro.cl/login/:splat 308
 /my/*                     https://aula.preumonteclaro.cl/my/:splat 308
 /course/*                 https://aula.preumonteclaro.cl/course/:splat 308
